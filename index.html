@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WallChitra Amazon Strategic Growth & Performance Proposal - Detailed</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F3F4F6;
+            color: #1F2937;
+            scroll-behavior: smooth;
+        }
+
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 650px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 380px;
+            max-height: 420px;
+        }
+
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 450px;
+            }
+        }
+
+        .gradient-header {
+            background: linear-gradient(135deg, #1E3A8A 0%, #2563EB 100%);
+        }
+        
+        .card-shadow-lg {
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            transition: transform 0.3s ease;
+        }
+        
+        .card-shadow-lg:hover {
+            transform: translateY(-4px);
+        }
+
+        .section-heading {
+            border-left: 6px solid #F59E0B;
+            padding-left: 1rem;
+            font-weight: 800;
+            color: #1F2937;
+        }
+
+        .so-w-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 0.75rem;
+        }
+        .so-w-icon {
+            color: #10B981;
+            margin-right: 0.75rem;
+            font-size: 1.25rem;
+        }
+        .so-w-text p {
+            line-height: 1.4;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Sticky Navigation -->
+    <nav class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm shadow-xl py-3 border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 flex justify-between items-center text-sm font-medium text-gray-600">
+            <span class="text-blue-700 font-bold tracking-tight text-lg">WallChitra Growth Strategy</span>
+            <div class="hidden md:flex space-x-6">
+                <a href="#overview" class="hover:text-blue-600">Overview & Goals</a>
+                <a href="#foundation-deep-dive" class="hover:text-blue-600">Phase I Deep Dive</a>
+                <a href="#scaling-deep-dive" class="hover:text-blue-600">Phase II Scaling</a>
+                <a href="#future-growth" class="hover:text-blue-600">Future Growth</a>
+                <a href="#pricing" class="hover:text-blue-600 font-extrabold text-orange-600">Investment & SoW</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header Section -->
+    <header class="gradient-header text-white py-16 px-4 sm:px-6 lg:px-8 card-shadow-lg mb-12">
+        <div class="max-w-7xl mx-auto text-center">
+            <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight mb-3">Accelerating Amazon Growth</h1>
+            <p class="text-xl md:text-2xl font-light opacity-90">A Strategic Proposal for WallChitra's Market Dominance</p>
+            <div class="mt-8 flex flex-col md:flex-row justify-center items-center gap-4 text-sm font-medium">
+                <span class="bg-white/20 px-4 py-2 rounded-full backdrop-blur-sm border border-white/30">Client: WallChitra</span>
+                <span class="bg-white/20 px-4 py-2 rounded-full backdrop-blur-sm border border-white/30">Prepared By: Priyanshu | Soumendu Ganguly</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Grid -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20 space-y-20">
+
+        <!-- Section 1: Overview & KPI Targets -->
+        <section id="overview" class="grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
+            
+            <div class="md:col-span-1 bg-white p-8 rounded-2xl card-shadow-lg sticky top-20">
+                <h2 class="text-2xl section-heading mb-4">Current Challenges & Opportunity</h2>
+                <p class="text-gray-600 mb-6 leading-relaxed text-sm border-b pb-4">
+                    The core challenge is the **critical 2.5-star rating** which directly converts high traffic (1,895 sessions) into a minimal 0.3% Conversion Rate (CVR). Our strategy is to first fix the foundational issues (listings, health, customer trust) and then leverage this optimized traffic for growth.
+                </p>
+                <div class="space-y-4 pt-4">
+                    <div class="p-4 rounded-xl border border-red-200 bg-red-50">
+                        <p class="text-xs text-red-700 uppercase font-bold tracking-wider">Major Constraint</p>
+                        <p class="text-4xl font-extrabold text-red-700 mt-1">2.5 <span class="text-lg font-normal">Star Rating</span></p>
+                    </div>
+                    <div class="p-4 rounded-xl border border-blue-200 bg-blue-50">
+                        <p class="text-xs text-blue-700 uppercase font-bold tracking-wider">Target Efficiency Goal</p>
+                        <p class="text-4xl font-extrabold text-blue-700 mt-1">5.0% <span class="text-lg font-normal">Target CVR</span></p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="md:col-span-2 bg-white p-8 rounded-2xl card-shadow-lg flex flex-col">
+                <h3 class="text-xl font-bold text-gray-800 mb-2">KPI Transformation: Closing the Performance Gap</h3>
+                <p class="text-sm text-gray-500 mb-6">Visualizing the necessary shift from current distressed metrics to the Phase 2 targets that will unlock sustainable sales growth and brand trust.</p>
+                <!-- Chart Container 1 -->
+                <div class="chart-container">
+                    <canvas id="transformationChart"></canvas>
+                </div>
+                <p class="text-xs text-gray-500 mt-4 italic">The target is to move Seller Rating above 4.5 and achieve a CVR that is 16 times the current rate by the end of Phase II, which is achievable with optimal listings and consistent customer service.</p>
+            </div>
+        </section>
+
+        <!-- Section 2: Phase I - Foundation Building (Deep Dive) -->
+        <section id="foundation-deep-dive">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl section-heading inline-block">Phase I Deep Dive: Foundation & Optimization (Weeks 1-4)</h2>
+                <p class="mt-3 text-gray-600 max-w-4xl mx-auto">This phase is 100% focused on maximizing organic performance, fixing account health, and establishing brand credibility before any advertising begins. This is the mandatory prerequisite for profitable PPC.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                
+                <!-- Listing Optimization Card -->
+                <div class="bg-white p-8 rounded-2xl card-shadow-lg border-t-4 border-yellow-500">
+                    <h3 class="text-xl font-extrabold text-yellow-800 mb-4 flex items-center"><span class="text-3xl mr-3">📝</span> Product Listing Mastery (98 SKUs)</h3>
+                    <p class="text-sm text-gray-600 mb-4 font-semibold">The goal is to increase discoverability and conversion through professional optimization.</p>
+                    <div class="space-y-3">
+                        <div class="so-w-item">
+                            <span class="so-w-icon">▶</span>
+                            <div class="so-w-text">
+                                <p class="font-medium text-gray-700"><strong>Full Content Rewrite:</strong> Titles, 5 Bullet Points, and Descriptions rewritten for SEO and consumer appeal.</p>
+                                <p class="text-xs text-gray-500">Crucial for both search ranking and conversion rate.</p>
+                            </div>
+                        </div>
+                        <div class="so-w-item">
+                            <span class="so-w-icon">▶</span>
+                            <div class="so-w-text">
+                                <p class="font-medium text-gray-700"><strong>Advanced Keyword Integration:</strong> Adding optimized backend search terms, focusing on **long-tail and regional keywords**.</p>
+                                <p class="text-xs text-gray-500">Targets niche and relevant local traffic for cheaper clicks.</p>
+                            </div>
+                        </div>
+                        <div class="so-w-item">
+                            <span class="so-w-icon">▶</span>
+                            <div class="so-w-text">
+                                <p class="font-medium text-gray-700"><strong>Compliance Check:</strong> Correcting attributes, browse nodes, and categories for optimal **discoverability** and avoiding suppression.</p>
+                                <p class="text-xs text-gray-500">Essential task to fix current suppressed/inactive product issues.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Account Health Card -->
+                <div class="bg-white p-8 rounded-2xl card-shadow-lg border-t-4 border-red-500">
+                    <h3 class="text-xl font-extrabold text-red-800 mb-4 flex items-center"><span class="text-3xl mr-3">🏥</span> Account Health & Compliance</h3>
+                    <p class="text-sm text-gray-600 mb-4 font-semibold">Immediate action to stabilize the 2.5-star rating and ensure compliance to prevent account risk.</p>
+                    <div class="space-y-3">
+                        <div class="so-w-item">
+                            <span class="so-w-icon">▶</span>
+                            <div class="so-w-text">
+                                <p class="font-medium text-gray-700"><strong>ODR & Metrics Monitoring:</strong> **Weekly monitoring** of Order Defect Rate (ODR), Late Dispatch Rate (LDR), and Cancellation Rate.</p>
+                                <p class="text-xs text-gray-500">Proactive checks to maintain Amazon's required performance targets.</p>
+                            </div>
+                        </div>
+                        <div class="so-w-item">
+                            <span class="so-w-icon">▶</span>
+                            <div class="so-w-text">
+                                <p class="font-medium text-gray-700"><strong>Negative Feedback Management:</strong> Proactive resolution of negative seller feedback and managing A-to-Z claims.</p>
+                                <p class="text-xs text-gray-500">Directly aimed at increasing the overall Seller Rating.</p>
+                            </div>
+                        </div>
+                        <div class="so-w-item">
+                            <span class="so-w-icon">▶</span>
+                            <div class="so-w-text">
+                                <p class="font-medium text-gray-700"><strong>Performance Notifications:</strong> Timely response and action on all Amazon performance notifications and policy warnings.</p>
+                                <p class="text-xs text-gray-500">Maintaining zero risk for account suspension.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Customer Service Card -->
+                <div class="bg-white p-8 rounded-2xl card-shadow-lg border-t-4 border-green-600">
+                    <h3 class="text-xl font-extrabold text-green-800 mb-4 flex items-center"><span class="text-3xl mr-3">🗣️</span> Customer Trust & Review Generation</h3>
+                    <p class="text-sm text-gray-600 mb-4 font-semibold">Converting sales into long-term trust and positive feedback.</p>
+                    <div class="space-y-3">
+                        <div class="so-w-item">
+                            <span class="so-w-icon">▶</span>
+                            <div class="so-w-text">
+                                <p class="font-medium text-gray-700"><strong>24-Hour Query Response:</strong> Guaranteeing **customer queries are answered within 24 hours** via Seller Central.</p>
+                                <p class="text-xs text-gray-500">Meets Amazon's strict response time metric.</p>
+                            </div>
+                        </div>
+                        <div class="so-w-item">
+                            <span class="so-w-icon">▶</span>
+                            <div class="so-w-text">
+                                <p class="font-medium text-gray-700"><strong>Review Request Automation:</strong> Sending automated and strategic review requests for every confirmed order.</p>
+                                <p class="text-xs text-gray-500">Increases the volume of positive ratings to drown out old negative ones.</p>
+                            </div>
+                        </div>
+                        <div class="so-w-item">
+                            <span class="so-w-icon">▶</span>
+                            <div class="so-w-text">
+                                <p class="font-medium text-gray-700"><strong>Delivery Feedback Loop:</strong> Building stronger trust via monitoring packaging and timely delivery feedback loops (internal review).</p>
+                                <p class="text-xs text-gray-500">Focuses on FBM process refinement.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Phase II - Accelerated Scaling (Deep Dive) -->
+        <section id="scaling-deep-dive">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl section-heading inline-block">Phase II Deep Dive: Advertising & Scaling (Ongoing)</h2>
+                <p class="mt-3 text-gray-600 max-w-4xl mx-auto">Once the foundation is solid, the strategic advertising system is launched to drive massive visibility and sales velocity, prioritizing ACoS control and efficiency.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                
+                <!-- Performance Projection Card -->
+                <div class="bg-white p-8 rounded-2xl card-shadow-lg flex flex-col">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Monthly Revenue vs. ACoS Targets</h3>
+                    <p class="text-sm text-gray-500 mb-6">Our goal is aggressive revenue scaling (blue bars) while concurrently stabilizing the Advertising Cost of Sales (ACoS - red line) **below 30% by Month 3** to ensure campaign profitability.</p>
+                    <!-- Chart Container 2 -->
+                    <div class="chart-container">
+                        <canvas id="projectionChart"></canvas>
+                    </div>
+                </div>
+                
+                <!-- Campaign Architecture Card -->
+                <div class="bg-white p-8 rounded-2xl card-shadow-lg border-t-4 border-blue-600">
+                    <h3 class="text-xl font-extrabold text-blue-800 mb-4 flex items-center"><span class="text-3xl mr-3">⚙️</span> PPC Campaign Architecture</h3>
+                    <p class="text-sm text-gray-600 mb-4 font-semibold">We deploy a diversified campaign mix to capture traffic at every stage of the customer journey:</p>
+                    
+                    <div class="chart-container" style="height: 250px; max-width: 100%; margin: 1rem auto;">
+                        <canvas id="campaignMixChart"></canvas>
+                    </div>
+
+                    <div class="space-y-3 mt-4">
+                        <p class="text-sm text-gray-700"><strong>Optimization Loop:</strong> Daily bid adjustments based on performance data, extensive negative keyword harvesting, and continuous split testing (A/B) of ad copy.</p>
+                        <p class="text-sm text-gray-700"><strong>Traffic Integration:</strong> Setting up Amazon Attribution tags for external traffic sources (Meta, Google) to earn Brand Referral Bonuses and boost organic BSR/ranking.</p>
+                        <p class="text-sm text-gray-700"><strong>Reporting:</strong> Weekly performance snapshots (key metrics) and a detailed **Monthly Strategic Growth Report** focusing on Sales, ACoS, and ROI.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Future Growth Opportunities -->
+        <section id="future-growth">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl section-heading inline-block">Future Growth Opportunities (Post-Stabilization)</h2>
+                <p class="mt-3 text-gray-600 max-w-4xl mx-auto">Once the core account is optimized and running profitably, we can shift focus to these high-impact brand-building and sales expansion initiatives.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <!-- A+ Content -->
+                <div class="bg-gray-100 p-6 rounded-xl card-shadow-lg">
+                    <span class="text-4xl text-purple-600 block mb-3">🎨</span>
+                    <h4 class="font-bold text-lg text-gray-800 mb-2">Amazon A+ Content Creation</h4>
+                    <p class="text-sm text-gray-600">Designing rich, modular product pages (A+) to enhance brand storytelling, drive higher conversion rates, and better defend against competitors.</p>
+                </div>
+
+                <!-- Brand Storefront -->
+                <div class="bg-gray-100 p-6 rounded-xl card-shadow-lg">
+                    <span class="text-4xl text-teal-600 block mb-3">🏬</span>
+                    <h4 class="font-bold text-lg text-gray-800 mb-2">Dedicated Brand Storefront</h4>
+                    <p class="text-sm text-gray-600">Developing a custom, multi-page brand store. This is the landing page for Brand Ads and improves customer loyalty by offering an on-Amazon branded shopping experience.</p>
+                </div>
+
+                <!-- Festival Sales -->
+                <div class="bg-gray-100 p-6 rounded-xl card-shadow-lg">
+                    <span class="text-4xl text-orange-600 block mb-3">🎉</span>
+                    <h4 class="font-bold text-lg text-gray-800 mb-2">Festival Promotions & B2B Expansion</h4>
+                    <p class="text-sm text-gray-600">Planning seasonal events (Diwali, New Year, etc.) using Coupons and Lightning Deals, and evaluating expansion into the high-volume Amazon Business (B2B) marketplace.</p>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Section 5: Fee Structure and Deliverables -->
+        <section id="pricing">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl section-heading inline-block">Investment & Complete Scope of Work (SoW)</h2>
+                <p class="mt-3 text-gray-600 max-w-4xl mx-auto">A comprehensive retainer covering specialized PPC strategy and essential account operations, ensuring full coverage of the detailed Scope of Work.</p>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                
+                <!-- Fee Card -->
+                <div class="bg-white p-8 rounded-2xl card-shadow-lg border-t-8 border-blue-600 lg:col-span-2">
+                    <div class="text-center mb-6">
+                        <span class="text-6xl text-blue-600 block mb-2">🎯</span>
+                        <h3 class="text-3xl font-extrabold text-blue-800">Total Comprehensive Monthly Retainer</h3>
+                        <p class="text-7xl font-black text-blue-600 mt-2">₹27,000</p>
+                        <p class="text-xl font-normal text-gray-500 mt-1">+ Applicable GST (Ad Spend is Separate)</p>
+                    </div>
+                    
+                    <h4 class="font-bold text-gray-800 mb-4 text-lg border-b pb-2">Investment Breakdown & Deliverables Summary:</h4>
+                    
+                    <div class="space-y-6">
+                        <!-- PPC Component (₹12,000) -->
+                        <div class="p-4 bg-gray-50 rounded-lg border border-gray-200">
+                            <h5 class="font-bold text-blue-700 text-xl mb-1">PPC Campaign Management & Strategy (₹12,000)</h5>
+                            <p class="text-sm text-gray-700">**Focus:** Sales Velocity & ACoS Control. Includes full campaign lifecycle management, daily bid adjustments, and advanced keyword strategy post-optimization.</p>
+                        </div>
+
+                        <!-- Core Operations Component (₹15,000 Total) -->
+                        <div class="p-4 bg-gray-50 rounded-lg border border-gray-200">
+                            <h5 class="font-bold text-orange-700 text-xl mb-1">Amazon Core Account Operations (₹15,000)</h5>
+                            <p class="text-sm text-gray-700">**Focus:** Stability, Trust, and Compliance. This investment covers the entire detailed Scope of Work (SoW) required for Phase I foundation building.</p>
+                            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-4">
+                                <!-- Health & Opt (₹5k) -->
+                                <div class="space-y-1 p-3 border border-orange-200 rounded-lg bg-white/50">
+                                    <p class="font-bold text-gray-800 text-base">₹5,000: Account Health & Optimization</p>
+                                    <p class="text-xs text-gray-600">Includes **98 SKU optimization**, up to **5 new products/month**, managing listing integrity, and daily compliance checks.</p>
+                                </div>
+                                <!-- Inventory (₹5k) -->
+                                <div class="space-y-1 p-3 border border-green-200 rounded-lg bg-white/50">
+                                    <p class="font-bold text-gray-800 text-base">₹5,000: Inventory & Logistics Oversight</p>
+                                    <p class="text-xs text-gray-600">Stock planning, FBA shipment tracking/reconciliation, and managing removal orders to prevent long-term storage fees.</p>
+                                </div>
+                                <!-- CS (₹5k) -->
+                                <div class="space-y-1 p-3 border border-red-200 rounded-lg bg-white/50">
+                                    <p class="font-bold text-gray-800 text-base">₹5,000: Customer Service & Trust</p>
+                                    <p class="text-xs text-gray-600">Handling A-to-Z claims, negative feedback, and guaranteeing **all customer queries are answered within 24 hours**.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Investment Allocation Chart -->
+                <div class="bg-white p-8 rounded-2xl card-shadow-lg flex flex-col items-center justify-center">
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">₹27K Retainer Allocation (4 Key Areas)</h3>
+                    <p class="text-sm text-gray-500 mb-6 text-center">A visual breakdown of the investment across the four core operational and strategic pillars.</p>
+                    <div class="chart-container" style="height: 280px; max-height: 280px;">
+                        <canvas id="pricingChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="bg-gray-800 text-white py-12 rounded-2xl mt-12">
+            <div class="max-w-7xl mx-auto px-4">
+                <h2 class="text-3xl font-bold text-center mb-10">The Next Step: Let's Begin the Transformation.</h2>
+                <div class="flex flex-col md:flex-row justify-between items-start gap-8">
+                    
+                    <!-- Contacts -->
+                    <div class="flex-1 min-w-0">
+                        <p class="text-gray-400 text-sm uppercase tracking-wider mb-2">Your Key Contacts</p>
+                        <div class="space-y-2">
+                            <div class="flex items-center">
+                                <span class="text-xl text-orange-400 mr-3">👤</span>
+                                <div>
+                                    <p class="text-lg font-semibold text-white">Priyanshu</p>
+                                    <p class="text-gray-300 text-sm">Dedicated Account Manager</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center">
+                                <span class="text-xl text-orange-400 mr-3">🧠</span>
+                                <div>
+                                    <p class="text-lg font-semibold text-white">Soumendu Ganguly</p>
+                                    <p class="text-gray-300 text-sm">Strategy & Oversight</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="h-20 w-px bg-gray-600 hidden md:block"></div>
+                    
+                    <!-- Office Details -->
+                    <div class="flex-1 min-w-0">
+                        <p class="text-gray-400 text-sm uppercase tracking-wider mb-2">Office Address</p>
+                        <div class="flex items-start">
+                            <span class="text-xl text-orange-400 mr-3 mt-1">📍</span>
+                            <div>
+                                <p class="font-semibold text-white mb-1 text-base">4th Floor, Tricity Trade Tower, 401</p>
+                                <p class="text-gray-300 text-sm">Patiala Rd, Zirakpur, Punjab 140603</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="h-20 w-px bg-gray-600 hidden md:block"></div>
+                    
+                    <!-- Final Investment Highlight -->
+                    <div class="flex-1 min-w-0 text-right md:text-left">
+                        <p class="text-gray-400 text-sm uppercase tracking-wider mb-2">Monthly Retainer</p>
+                        <p class="font-black text-6xl text-orange-400">₹27K</p>
+                        <p class="text-gray-500 text-sm mt-1">+ GST (Ad Spend Separate)</p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+    </main>
+
+    <!-- Chart Logic -->
+    <script>
+        // Function to safely wrap long labels in charts
+        function wrapLabels(labels) {
+            const maxLineLength = 22; 
+            return labels.map(label => {
+                if (label.length > maxLineLength) {
+                    let lines = [];
+                    let currentLine = '';
+                    label.split(' ').forEach(word => {
+                        if ((currentLine + ' ' + word).length <= maxLineLength) {
+                            currentLine += (currentLine === '' ? '' : ' ') + word;
+                        } else {
+                            if (currentLine !== '') {
+                                lines.push(currentLine);
+                            }
+                            currentLine = word;
+                        }
+                    });
+                    lines.push(currentLine);
+                    return lines;
+                }
+                return label;
+            });
+        }
+
+        const commonPlugins = {
+            tooltip: {
+                callbacks: {
+                    title: function(tooltipItems) {
+                        const item = tooltipItems[0];
+                        let label = item.chart.data.labels[item.dataIndex];
+                        if (Array.isArray(label)) {
+                            // Join the wrapped lines for the tooltip title
+                            return label.join(' ');
+                        } else {
+                            return label;
+                        }
+                    }
+                }
+            },
+            legend: {
+                labels: {
+                    usePointStyle: true,
+                    font: { family: 'Inter', size: 12 }
+                }
+            }
+        };
+
+        const ctxTransform = document.getElementById('transformationChart').getContext('2d');
+        new Chart(ctxTransform, {
+            type: 'bar',
+            data: {
+                labels: ['Seller Rating (Stars)', 'Conversion Rate (%)'],
+                datasets: [
+                    {
+                        label: 'Current Status',
+                        data: [2.5, 0.3],
+                        backgroundColor: '#EF4444',
+                        borderRadius: 8
+                    },
+                    {
+                        label: 'Phase 2 Target',
+                        data: [4.5, 5.0],
+                        backgroundColor: '#10B981',
+                        borderRadius: 8
+                    }
+                ]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: commonPlugins,
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        max: 6,
+                        title: { display: true, text: 'Metric Value' }
+                    }
+                }
+            }
+        });
+
+        const ctxProjection = document.getElementById('projectionChart').getContext('2d');
+        new Chart(ctxProjection, {
+            type: 'bar',
+            data: {
+                labels: wrapLabels(['Month 1 (Opt)', 'Month 2 (Launch)', 'Month 3 (Scale)', 'Month 4 (Stable)']),
+                datasets: [
+                    {
+                        type: 'line',
+                        label: 'Target ACoS (%)',
+                        data: [45, 38, 30, 25],
+                        borderColor: '#EF4444',
+                        borderWidth: 4,
+                        yAxisID: 'y1',
+                        tension: 0.4
+                    },
+                    {
+                        type: 'bar',
+                        label: 'Proj. Revenue (INR)',
+                        data: [20000, 45000, 100000, 168000],
+                        backgroundColor: '#2563EB',
+                        borderRadius: 6,
+                        hoverBackgroundColor: '#1E40AF',
+                        yAxisID: 'y'
+                    }
+                ]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: commonPlugins,
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        position: 'left',
+                        title: { display: true, text: 'Revenue (INR)' }
+                    },
+                    y1: {
+                        beginAtZero: true,
+                        position: 'right',
+                        max: 60,
+                        grid: { drawOnChartArea: false },
+                        title: { display: true, text: 'ACoS (%)' }
+                    }
+                }
+            }
+        });
+
+        const ctxCampaign = document.getElementById('campaignMixChart').getContext('2d');
+        new Chart(ctxCampaign, {
+            type: 'polarArea',
+            data: {
+                labels: wrapLabels(['Strategic Automatic', 'Manual Keywords', 'Product Targeting', 'Sponsored Display', 'Sponsored Brand']),
+                datasets: [{
+                    label: 'Campaign Focus',
+                    data: [20, 30, 20, 15, 15],
+                    backgroundColor: [
+                        'rgba(37, 99, 235, 0.8)',
+                        'rgba(245, 158, 11, 0.8)',
+                        'rgba(16, 185, 129, 0.8)',
+                        'rgba(139, 92, 246, 0.8)',
+                        'rgba(236, 72, 153, 0.8)'
+                    ],
+                    borderWidth: 1
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: commonPlugins,
+                scales: {
+                    r: {
+                        ticks: { display: false },
+                        grid: { color: '#E5E7EB' }
+                    }
+                }
+            }
+        });
+
+        // UPDATED PRICING CHART FOR ₹27,000 BREAKDOWN
+        const ctxPricing = document.getElementById('pricingChart').getContext('2d');
+        new Chart(ctxPricing, {
+            type: 'doughnut',
+            data: {
+                // New 4-segment breakdown: 12k + 5k + 5k + 5k = 27k
+                labels: wrapLabels(['PPC Campaign Management & Strategy (₹12K)', 'Account Health & Optimization (₹5K)', 'Inventory & Logistics (₹5K)', 'Customer Service & Trust Building (₹5K)']),
+                datasets: [{
+                    data: [12000, 5000, 5000, 5000], 
+                    backgroundColor: [
+                        '#2563EB', // PPC (₹12,000)
+                        '#F59E0B', // Health (₹5,000)
+                        '#10B981', // Inventory (₹5,000)
+                        '#EF4444'  // CS (₹5,000)
+                    ],
+                    hoverOffset: 8
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: commonPlugins
+            }
+        });
+    </script>
+</body>
+</html>
